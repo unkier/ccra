@@ -1,0 +1,22 @@
+[project]
+name = "ccra"
+version = "0.1.0"
+description = "Claude Code Remote Agents - Expose Claude Code agents as MCP tools"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "claude-agent-sdk>=0.1.45",
+    "fastmcp>=3.0",
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+ccra = "ccra.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ccra"]
