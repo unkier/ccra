@@ -250,4 +250,4 @@ This entire project — every line of code, every config file, this README, and 
 
 ## License
 
-[MIT](LICENSE) — Copyright 2025 Dmitrii Shapovalov
+[MIT](LICENSE) — Copyright 2026 Dmitrii Shapovalov
